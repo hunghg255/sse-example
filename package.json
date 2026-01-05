@@ -1,0 +1,14 @@
+{
+  "name": "sse-example",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "pnpm run frontend & pnpm run backend",
+    "frontend": "pnpm --dir ./frontend run dev",
+    "backend": "pnpm --dir ./backend run dev"
+  },
+  "keywords": [],
+  "author": "hunghg255",
+  "license": "ISC"
+}
